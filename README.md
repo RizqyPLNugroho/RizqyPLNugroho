@@ -2,14 +2,10 @@
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/RizqyPLNugroho/RizqyPLNugroho/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/RizqyPLNugroho/RizqyPLNugroho/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
 ###
 
 <img data-importer="image" align="right" height="150" src="https://media1.tenor.com/m/6f9rJiePpNYAAAAd/touhou-9.gif"  />
+
 
 ###
 
@@ -38,8 +34,7 @@
 
 ###
 
-<br clear="both">
-
-<img data-importer="snake" src="https://raw.githubusercontent.com/RizqyPLNugroho/RizqyPLNugroho/snake-output/snake.svg" alt="Snake animation" />
-
 ###
+<div align="left">
+  <img src="https://count.getloli.com/@RizqyPLNugroho?theme=booru-jaypee&padding=6&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" />
+</div>
